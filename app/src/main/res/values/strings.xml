@@ -1,0 +1,64 @@
+<resources>
+    <string name="app_name">Loceater</string>
+
+    <string name="profile_initials">HG</string>
+    <string name="welcome_default">Hello, Foodie</string>
+    <string name="home_subtitle">What do you want to eat today?</string>
+    <string name="search_hint">Search \'Biryani\'...</string>
+    <string name="filter_text">Filter</string>
+
+    <string name="nav_book_table">Book Table</string>
+    <string name="nav_history">History</string>
+    <string name="nav_party">Party</string>
+
+    <string name="title_offers">Special Offers 🔥</string>
+    <string name="title_nearby">Restaurants Near You</string>
+    <string name="action_see_all">See All</string>
+
+    <string name="cd_profile">User Profile</string>
+    <string name="cd_search_icon">Search Icon</string>
+    <string name="cd_table_icon">Table Booking Icon</string>
+    <string name="cd_recent_icon">History Icon</string>
+    <string name="cd_party_icon">Party Icon</string>
+
+    <string name="profile_title">My Profile</string>
+    <string name="profile_name_placeholder">Harish Gaje</string>
+    <string name="profile_subtitle">Food Enthusiast</string>
+    <string name="action_logout">Log Out</string>
+
+    <string name="register_title">Create Account</string>
+    <string name="register_subtitle">Join us to find the best food!</string>
+    <string name="hint_full_name">Full Name</string>
+    <string name="hint_email">Email Address</string>
+    <string name="hint_phone">Phone Number</string>
+    <string name="hint_password">Create Password</string>
+    <string name="label_role_selection">I am a:</string>
+    <string name="role_customer">Customer</string>
+    <string name="role_manager">Restaurant Manager</string>
+    <string name="action_create_account">CREATE ACCOUNT</string>
+    <string name="action_login_redirect">Already have an account? Login</string>
+    <string name="history_title">History 📜</string>
+    <string name="cd_no_history">No History Illustration</string>
+    <string name="history_empty_title">No Orders Yet</string>
+    <string name="history_empty_msg">Looks like you haven\'t booked any tables or ordered food yet. Start exploring!</string>
+    <string name="mgr_dashboard">Dashboard</string>
+    <string name="mgr_default_hotel">Spice Garden</string>
+    <string name="mgr_stat_tables">Active Tables</string>
+    <string name="mgr_stat_revenue">Revenue</string>
+    <string name="mgr_stat_waste">Wasted</string>
+
+    <string name="mgr_sec_live">Live Operations</string>
+    <string name="mgr_sec_kitchen">Kitchen &amp; Menu</string>
+    <string name="mgr_sec_growth">Growth &amp; Insights</string>
+
+    <string name="mgr_btn_live">Live Status</string>
+    <string name="mgr_btn_bookings">Bookings</string>
+    <string name="mgr_btn_party">Party</string>
+    <string name="mgr_btn_inventory">Inventory</string>
+    <string name="mgr_btn_menu">Edit Menu</string>
+    <string name="mgr_btn_analytics">Analytics</string>
+    <string name="mgr_btn_offer">New Offer</string>
+    <string name="mgr_btn_feedback">Feedback</string>
+    <string name="cd_icon">Icon</string>
+    <string name="logout">Logout</string>
+</resources>
